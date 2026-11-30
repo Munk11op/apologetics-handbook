@@ -1,13 +1,15 @@
 {
- "version": "13.4.0",
+ "version": "13.5.0",
  "date": "2026-11-29",
  "notes": [
-  "A new topic: 2O · Shia Islam, Quranists and Ahmadiyya (owner request), with nine cards (226 in all):",
-  "Quranists (Qur'an only, no hadith): \"Qur'an Alone Cannot Vouch for the Qur'an\"; \"The Islamic Dilemma Has No Exit for a Quranist\"; \"A Messenger Without a History.\"",
-  "Twelver Shia: \"The Imamate Is Not in the Qur'an\"; \"The Hidden Imam and the Guide We Need\"; \"Who Kept the Qur'an? The Companions Dilemma\"; and \"Karbala and the Cross,\" a bridge to the gospel from Shia devotion to Husayn.",
-  "Ahmadiyya: answers to \"Jesus survived the cross and died in Kashmir\" and \"The Promised Messiah has already come.\"",
-  "Honest ratings. Six of the seven arguments are rated MODERATE, because each group has a serious reply and the card gives it. The one rated STRONG applies the handbook's main argument to a Qur'an-only reader. No card uses the old slanders (a different Shia Qur'an, and the like), and each says how to speak to people who are often badly treated by other Muslims.",
-  "How they were checked. All 81 Bible and Qur'an quotations were matched to the text by tools/checkquotes.py. Hadith and Shia traditions are summarized, never quoted: Bukhari 4986 and Tirmidhi 3713 were read in the open hadith dataset. The history (the occultation and its dates, the groups after the eleventh Imam, Rashad Khalifa's removal of two verses, the Kashmir tomb) was checked against reference works, and the reading lists name the standard academic books on each subject, which were not read for this update."
+  "Shia sources added to the Islam cards (owner request). A Shia Muslim does not accept Bukhari or Muslim, so eight cards now also cite Shia books for the same point:",
+  "Aisha's Age: al-Kafi (a report graded sound by al-Majlisi that the Prophet took Aisha to bed at ten) and the Shia legal rule of nine lunar years.",
+  "Apostasy: al-Kafi and Man la yahduruhu al-faqih (reports from Imams al-Baqir and al-Sadiq), with the modern Shia jurists who dissent.",
+  "The Aorta Test: al-Saduq's creed, which says the Prophet was poisoned at Khaybar and the poison cut his aorta.",
+  "Abrogation and One Standard for Preservation: al-Khoei's al-Bayan, which lists twelve Sunni reports of missing verses and argues that accepting them means the Qur'an was altered.",
+  "\"Scourge Them\" (4:34): Tabataba'i's al-Mizan and the limits Shia jurists set.",
+  "Half a Witness (2:282): Nahj al-Balagha, Sermon 80, attributed to Ali.",
+  "The Satanic Verses: a note that Shia scholars reject the story, so the card should not be used with a Shia Muslim."
  ],
  "page": {
   "online": "https://munk11op.github.io/apologetics-handbook/",
@@ -22,13 +24,13 @@
    {
     "path": "Apologetics_Handbook.html",
     "src": "index.html",
-    "sha256": "bbd177945068599853c8bfa9ae678973fa6dc77c7934389426b2915389af27bf",
-    "size": 4366044
+    "sha256": "9c5b26569660f4ca67059e6a9675b61c6c13f2fbc647776b983ae07f920a68ec",
+    "size": 4373304
    },
    {
     "path": "live_app.py",
     "src": "app/live_app.py",
-    "sha256": "41dbb64e5a5dc9ba7121fa0f93abe8d26d1e57894e5d98abb23a30dfa284856d",
+    "sha256": "c7a672fed25fa1bac4a2d20ee618047602422f7ae34c5b8b4991129f01b82897",
     "size": 40788
    },
    {
