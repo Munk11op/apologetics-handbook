@@ -1,13 +1,15 @@
 {
- "version": "13.6.0",
+ "version": "13.7.0",
  "date": "2026-11-29",
  "notes": [
-  "Shia sources now say how Shia scholars grade them (owner request: sources comparable to sahih hadith). Shia hadith scholars grade a report sahih (sound), hasan (good), muwaththaq (reliable) or da'if (weak). The grades below are al-Majlisi's, from his commentary on al-Kafi, unless noted:",
-  "Top grade, sahih: the report that the Prophet took Aisha to bed at ten (Aisha's Age), and the report that a man who leaves Islam is executed (Apostasy), which al-Behbudi also grades sahih.",
-  "Reliable, hasan or muwaththaq: a girl of nine is no longer a child (hasan); the Qur'an once had seventeen thousand verses (muwaththaq, and included in Mohseni's collection of reliable hadith); all but three turned back after the Prophet (hasan or muwaththaq), which is now cited on the \"Who Kept the Qur'an?\" card.",
-  "Weak, and the cards now say so: the saying in al-Kafi that women are deficient in reason has a broken chain (mursal), and Sermon 80 of Nahj al-Balagha has no chain at all. The \"Half a Witness\" card tells you to rest on the Qur'an verse when speaking with a Shia Muslim.",
-  "The answer card \"Those are Sunni books\" explains the four grades and lists which source holds which.",
-  "Six lines were added. Nothing was reworded and no card was added (227)."
+  "Thirteen new cards in Roman Catholicism (owner request: mortal sin, with a basic syllogism showing it is works-based and harmful, and much more). The topic now has 22 cards.",
+  "Two full cards:",
+  "Mortal Sin Makes Staying Saved Depend on Works (MODERATE). The syllogism: if staying justified depends on what a person does and avoids, salvation rests in part on works; Rome teaches exactly that (Trent, Session 6, ch. 14–15 and canons 24, 27, 29); Scripture says what is by grace \"is no longer by works\" (Rom 11:6). A second step shows the harm: it takes away the peace and freedom from fear that Christ gives (Rom 5:1; 8:1; 8:15). The card says the teaching does harm and never that Catholics are evil.",
+  "Assurance: Scripture Says You May Know (MODERATE). 1 John 5:13 beside Trent's chapter 9, which says nobody can know with the certainty of faith that he has obtained grace.",
+  "Eleven answer cards: \"1 John 5:16 teaches mortal and venial sin\"; \"Jesus gave His priests the power to forgive sins (John 20:23)\"; \"Catholics do not believe we earn salvation\"; \"After God forgives a sin, a debt of temporal punishment remains\"; \"An indulgence is not buying forgiveness\"; \"Protestants removed seven books from the Bible\"; \"The Catholic Church gave you the Bible\"; transubstantiation; \"Missing Sunday Mass without a serious reason is a mortal sin\"; \"Priests do not marry, because Christ and Paul did not\"; \"We venerate Mary and the saints. We do not worship them\".",
+  "Veneration (owner request: in Rome's own context and in the Bible's, veneration is meant for God alone). In Scripture every creature offered religious veneration refuses it (Acts 10:25–26; Rev 19:10; 22:8–9). The New Testament uses the verb of dulia for serving God (1 Thess 1:9) and for the pagans' sin (Gal 4:8). Trent itself uses \"veneration\" for the worship of God (Session 13, ch. 5) and says that before images \"we kiss... and prostrate ourselves\" (Session 25); the Catechism uses \"venerate\" for what the first commandment keeps for God (CCC 2112); and Aquinas teaches that Christ's image is adored with latria (Summa III, q. 25, a. 3).",
+  "Sources, each read for this version: the Council of Trent in Waterworth's 1848 translation (Sessions 4, 6, 13, 14, 24, 25); the Catechism (summarized, with a few short phrases quoted); The Catholic Encyclopedia (1908–1910) on the canon, celibacy, indulgences, grace and dulia; Aquinas's Summa Theologiae (1920 Dominican translation); Jerome's two prefaces; Athanasius' Festal Letter 39; Josephus, Against Apion 1.8; the Douay-Rheims text of Tobit and Maccabees; the Augsburg Confession, art. 11; and Chemnitz's Examination of the Council of Trent in Latin (my translation). All Bible quotations are the BSB.",
+  "Fair to the other side. The cards grant what is true: Rome does not teach earning the first grace, an indulgence is not the purchase of forgiveness, singleness is a real gift, and many Protestants hold that salvation can be lost."
  ],
  "page": {
   "online": "https://munk11op.github.io/apologetics-handbook/",
@@ -22,13 +24,13 @@
    {
     "path": "Apologetics_Handbook.html",
     "src": "index.html",
-    "sha256": "869d758f011c5596554e8359eeb9efcd985408e5dc7f7d3550cdd29c6ece7b3b",
-    "size": 4376116
+    "sha256": "07375a8ffd8e3aa39273b7612ca30fbf1ac7d1395992cbbe5a20c894adb505d7",
+    "size": 4550533
    },
    {
     "path": "live_app.py",
     "src": "app/live_app.py",
-    "sha256": "54a6ced0867467a7f34bd4207685f5273fdd8ca4deb0185a949722c845127c3a",
+    "sha256": "be3fffd74cb09b6c177c0c5138baf6958bb4cbc0da5c13c26f6d15f0f3b8e520",
     "size": 40788
    },
    {
