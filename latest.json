@@ -1,13 +1,13 @@
 {
- "version": "13.3.0",
- "date": "2026-11-23",
+ "version": "13.4.0",
+ "date": "2026-11-29",
  "notes": [
-  "Three books added to the Roman Catholic and Eastern Orthodox topics (owner request, from a video recommending them): Martin Chemnitz, Examination of the Council of Trent; Joshua Schooping, Disillusioned; Matthew Barrett, The Reformation as Renewal.",
-  "Six new answer cards (217 in all):",
-  "Roman Catholicism: \"Scripture and Tradition together are the word of God\" (Chemnitz's eight kinds of tradition, seven accepted and one refused); \"Protestantism began in 1517. Where was your church before Luther?\" (Calvin's reply to Sadoleto, the Reformation confessions, Barrett's argument); \"The Church has always believed in purgatory\" (Chemnitz's history; Augustine still unsure around 420).",
-  "Eastern Orthodoxy: \"The church has always venerated icons\" (the Council of Elvira, Epiphanius, Gregory the Great, the councils of 787 and 794); \"Christians have always prayed to the saints\" (two hundred years of silence; Origen's hesitation); \"Orthodoxy is the unchanged Church of the apostles\" (Schooping's case from the inside).",
-  "The books are now on the reading lists of six existing cards: tradition, icons, prayer to the saints, justification, the Mass and the \"unchanging Church.\" No existing argument was reworded.",
-  "What was actually read. Chemnitz: the relevant sections of the whole work in the original Latin, which is in the public domain; his words on the cards are translated from it. Barrett: the publisher's free sample (contents and first chapter). Schooping: the book was not available, so the cards rely on the publisher's description, three published reviews (including a chapter-by-chapter review in the Puritan Reformed Journal) and readers' chapter summaries, and say so. Every Bible quotation is the Berean Standard Bible, checked by tools/checkquotes.py; the other quotations are from public-domain documents checked at their sources."
+  "A new topic: 2O · Shia Islam, Quranists and Ahmadiyya (owner request), with nine cards (226 in all):",
+  "Quranists (Qur'an only, no hadith): \"Qur'an Alone Cannot Vouch for the Qur'an\"; \"The Islamic Dilemma Has No Exit for a Quranist\"; \"A Messenger Without a History.\"",
+  "Twelver Shia: \"The Imamate Is Not in the Qur'an\"; \"The Hidden Imam and the Guide We Need\"; \"Who Kept the Qur'an? The Companions Dilemma\"; and \"Karbala and the Cross,\" a bridge to the gospel from Shia devotion to Husayn.",
+  "Ahmadiyya: answers to \"Jesus survived the cross and died in Kashmir\" and \"The Promised Messiah has already come.\"",
+  "Honest ratings. Six of the seven arguments are rated MODERATE, because each group has a serious reply and the card gives it. The one rated STRONG applies the handbook's main argument to a Qur'an-only reader. No card uses the old slanders (a different Shia Qur'an, and the like), and each says how to speak to people who are often badly treated by other Muslims.",
+  "How they were checked. All 81 Bible and Qur'an quotations were matched to the text by tools/checkquotes.py. Hadith and Shia traditions are summarized, never quoted: Bukhari 4986 and Tirmidhi 3713 were read in the open hadith dataset. The history (the occultation and its dates, the groups after the eleventh Imam, Rashad Khalifa's removal of two verses, the Kashmir tomb) was checked against reference works, and the reading lists name the standard academic books on each subject, which were not read for this update."
  ],
  "page": {
   "online": "https://munk11op.github.io/apologetics-handbook/",
@@ -22,13 +22,13 @@
    {
     "path": "Apologetics_Handbook.html",
     "src": "index.html",
-    "sha256": "695761a44c8d71aa459b6277c4459eadc57ce6b075ccf5c628713301b6033fd4",
-    "size": 4272038
+    "sha256": "bbd177945068599853c8bfa9ae678973fa6dc77c7934389426b2915389af27bf",
+    "size": 4366044
    },
    {
     "path": "live_app.py",
     "src": "app/live_app.py",
-    "sha256": "758fd455c36ebf84462cb7ef5b0cd8d7640121c6558aef587d018f6955febf94",
+    "sha256": "41dbb64e5a5dc9ba7121fa0f93abe8d26d1e57894e5d98abb23a30dfa284856d",
     "size": 40788
    },
    {
