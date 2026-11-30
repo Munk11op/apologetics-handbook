@@ -1,15 +1,13 @@
 {
- "version": "13.5.0",
+ "version": "13.6.0",
  "date": "2026-11-29",
  "notes": [
-  "Shia sources added to the Islam cards (owner request). A Shia Muslim does not accept Bukhari or Muslim, so eight cards now also cite Shia books for the same point:",
-  "Aisha's Age: al-Kafi (a report graded sound by al-Majlisi that the Prophet took Aisha to bed at ten) and the Shia legal rule of nine lunar years.",
-  "Apostasy: al-Kafi and Man la yahduruhu al-faqih (reports from Imams al-Baqir and al-Sadiq), with the modern Shia jurists who dissent.",
-  "The Aorta Test: al-Saduq's creed, which says the Prophet was poisoned at Khaybar and the poison cut his aorta.",
-  "Abrogation and One Standard for Preservation: al-Khoei's al-Bayan, which lists twelve Sunni reports of missing verses and argues that accepting them means the Qur'an was altered.",
-  "\"Scourge Them\" (4:34): Tabataba'i's al-Mizan and the limits Shia jurists set.",
-  "Half a Witness (2:282): Nahj al-Balagha, Sermon 80, attributed to Ali.",
-  "The Satanic Verses: a note that Shia scholars reject the story, so the card should not be used with a Shia Muslim."
+  "Shia sources now say how Shia scholars grade them (owner request: sources comparable to sahih hadith). Shia hadith scholars grade a report sahih (sound), hasan (good), muwaththaq (reliable) or da'if (weak). The grades below are al-Majlisi's, from his commentary on al-Kafi, unless noted:",
+  "Top grade, sahih: the report that the Prophet took Aisha to bed at ten (Aisha's Age), and the report that a man who leaves Islam is executed (Apostasy), which al-Behbudi also grades sahih.",
+  "Reliable, hasan or muwaththaq: a girl of nine is no longer a child (hasan); the Qur'an once had seventeen thousand verses (muwaththaq, and included in Mohseni's collection of reliable hadith); all but three turned back after the Prophet (hasan or muwaththaq), which is now cited on the \"Who Kept the Qur'an?\" card.",
+  "Weak, and the cards now say so: the saying in al-Kafi that women are deficient in reason has a broken chain (mursal), and Sermon 80 of Nahj al-Balagha has no chain at all. The \"Half a Witness\" card tells you to rest on the Qur'an verse when speaking with a Shia Muslim.",
+  "The answer card \"Those are Sunni books\" explains the four grades and lists which source holds which.",
+  "Six lines were added. Nothing was reworded and no card was added (227)."
  ],
  "page": {
   "online": "https://munk11op.github.io/apologetics-handbook/",
@@ -24,13 +22,13 @@
    {
     "path": "Apologetics_Handbook.html",
     "src": "index.html",
-    "sha256": "9c5b26569660f4ca67059e6a9675b61c6c13f2fbc647776b983ae07f920a68ec",
-    "size": 4373304
+    "sha256": "869d758f011c5596554e8359eeb9efcd985408e5dc7f7d3550cdd29c6ece7b3b",
+    "size": 4376116
    },
    {
     "path": "live_app.py",
     "src": "app/live_app.py",
-    "sha256": "c7a672fed25fa1bac4a2d20ee618047602422f7ae34c5b8b4991129f01b82897",
+    "sha256": "54a6ced0867467a7f34bd4207685f5273fdd8ca4deb0185a949722c845127c3a",
     "size": 40788
    },
    {
