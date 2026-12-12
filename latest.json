@@ -1,15 +1,15 @@
 {
- "version": "13.8.0",
- "date": "2026-12-05",
+ "version": "13.9.0",
+ "date": "2026-12-12",
  "notes": [
-  "Seven new answer cards from Justin Martyr (owner request: \"Add Justin cards\"). Justin was a philosopher who became a Christian, taught in Rome and was beheaded there about 165. His First Apology (to the emperor Antoninus Pius, about 155) and Dialogue with Trypho (about 160) are the fullest Christian writings that survive from the generation after the apostles.",
-  "2J: \"Nobody called Jesus God until the Council of Nicaea in 325.\" Justin, about 170 years earlier: the Son \"is even God\" (First Apology 63); Christians worship him (13).",
-  "3N: \"The first Christians were Oneness.\" Justin: those \"who affirm that the Son is the Father\" know neither (First Apology 63); the Word is \"numerically distinct\" (Dialogue 128–129); baptism in the threefold name (First Apology 61).",
-  "3N: \"Before Nicaea the church was unitarian.\" Justin knew people who said Jesus was \"man of men\" and said, \"I do not agree\" (Dialogue 48); he says the Son existed as God before the ages and is worshiped with the Father and the Spirit.",
-  "3J: \"Justin already believed in the Real Presence and the sacrifice of the Mass.\" Granted that he calls the Eucharist Christ's flesh and blood (First Apology 66); but he says prayer and thanksgiving \"are the only perfect and well-pleasing sacrifices,\" offered in remembrance (Dialogue 117), and calls all Christians \"the true high priestly race of God\" (116). Compared with Trent, Session 22, canon 3.",
-  "3J: \"Read the early Church Fathers and you will become Catholic.\" Justin's thousand years in a rebuilt Jerusalem (Dialogue 80–81), which Rome does not teach (CCC 676), and his rule: \"I choose to follow not men or men's doctrines, but God.\"",
-  "1E: \"Nobody treated the four Gospels as Scripture until Irenaeus.\" Justin: the \"memoirs of the apostles\" are read every Sunday with the prophets (First Apology 67), \"are called Gospels\" (66), and were written by \"His apostles and those who followed them\" (Dialogue 103).",
-  "3M: \"God's people must keep the Sabbath; Sunday came from Constantine.\" Justin's Sunday gathering (First Apology 67), about 150 years before Constantine; and, to be fair, his welcome for Jewish believers who kept the law without imposing it (Dialogue 47)."
+  "Twelve more channels in the video library, gathered with the owner's Video Harvester. InspiringPhilosophy, PfanderFilms (Jay Smith), CIRA International (Al Fadi), Capturing Christianity, Cross Examined (Frank Turek), Reasonable Faith (William Lane Craig), Truth Unites (Gavin Ortlund), Ruslan KD, Mike Winger, Redeemed Zoomer, Dr. Jonathan McLatchie and Alpha and Omega Ministries (James White). All 26 channels' lists were refreshed at the same time, adding what they posted since November: 30,383 videos in all (was 18,229).",
+  "Video ages stay current. The library used to show YouTube's \"5d ago\" exactly as it read on the day the list was collected, so it went stale. Each video now keeps an anchor day, and the app works out \"3 years ago\" from today. VideoLibrary.md counts from the newest upload in the list.",
+  "Seven new answer cards from the new channels' videos. Forty-seven of their videos (32 hours) were transcribed on this computer (private working notes, never published) and searched for arguments the handbook did not answer yet. Every Bible and Qur'an quotation was matched word for word against the BSB and Pickthall.",
+  "2A: \"The Islamic Dilemma is a new trick invented by YouTube apologists.\" George of Bʿeltan, Syriac Orthodox patriarch from 758, answered the charge of corruption in his commentary on Matthew by asking when, who, why and which words, and pointed to Qur'an 10:94 (Bert Jacobs's study; marked VERIFY until the chapter itself is read).",
+  "2B-4: \"John 1:21 shows the Prophet is not the Messiah, so it's Muhammad\" (John 6:14; 7:40–41; Acts 3:22–26). \"Isaiah 21:7's donkey rider and camel rider are Jesus and Muhammad\" (the oracle is against Babylon: Elam and Media, \"Fallen, fallen is Babylon!\").",
+  "2B-11: \"Abraham smashing the idols and surviving the fire is revealed history.\" The same story, turn by turn, is in Genesis Rabbah 38:13.",
+  "2B-12: \"Your apologists say Muhammad never existed, the first mosques faced Petra and the Qur'an was Aramaic.\" Grants that these are fringe (David King on Gibson, François de Blois on Luxenberg), and points to the mainstream questions instead.",
+  "2D-3: \"Even William Lane Craig rejects the Son's eternal begetting.\" The doctrine versus models of it; the Nicene Creed's \"begotten, not made\"; Surah 112."
  ],
  "page": {
   "online": "https://munk11op.github.io/apologetics-handbook/",
@@ -24,13 +24,13 @@
    {
     "path": "Apologetics_Handbook.html",
     "src": "index.html",
-    "sha256": "99cde2706981f72d856bcf607f8caf5d2af9459bdd55db8e74775350fd3765ae",
-    "size": 4673761
+    "sha256": "9aa9c5f13a75492c44b20df7b42544e677d34b8fd3dcdbf41cb3235926da4e0f",
+    "size": 5308640
    },
    {
     "path": "live_app.py",
     "src": "app/live_app.py",
-    "sha256": "b8a5551425e6c826e0b4d1f825838da257611094e625002f55a6e19e49e77720",
+    "sha256": "201b23313f5fc977618dddfdf330fc0ba64342334f8bab56e33501f21ca48fa0",
     "size": 40788
    },
    {
