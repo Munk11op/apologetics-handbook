@@ -1,15 +1,9 @@
 {
- "version": "13.10.0",
- "date": "2026-12-12",
+ "version": "13.10.1",
+ "date": "2026-12-14",
  "notes": [
-  "Eleven new answer cards from a second batch of videos. Twenty-four more videos from the new channels (22 hours) were gathered with Video Harvester, transcribed on this computer (private working notes, never published) and compared with the handbook to find what it didn't answer yet. Every Bible and Qur'an quotation was matched word for word against the BSB and Pickthall; hadith are summarized, not quoted.",
-  "1C: \"Jesus never existed\" (Paul met \"James, the Lord's brother,\" Gal 1:19; Tacitus; Josephus; Bart Ehrman's Did Jesus Exist?). \"Our earliest copies are a century after the originals, so anything could have changed\" (readings known to Irenaeus and Origen still survive in later manuscripts).",
-  "1D: \"Fallible humans can't write an infallible book.\"",
-  "1E: Divine hiddenness: \"If a loving God existed, no one open to Him would be left without belief\" (Isa 45:15; Pascal, Pensées 430; Kierkegaard's king and the maiden).",
-  "2F: \"Uthman only unified the dialect\" (unvowelled script; small differences between Uthman's own regional copies at 2:132 and 9:100; rival \"Uthman's own copy\" claims, marked VERIFY).",
-  "2G: \"Sahih Bukhari reports many miracles of Muhammad\" (Bukhari 4981: his sign was the revelation).",
-  "2N: \"'My God, My God, why have You forsaken Me?' God can't abandon God\" (Psalm 22; two natures; one will).",
-  "3E: The Buddha's parable of the poisoned arrow."
+  "Website: \"Save as a file\" works. The owner approved claude.ai's file-saving permission (downloads), so on the website Settings > \"Save as a file\" now offers handbook-backup.json through claude.ai's own confirmation; the visitor can say no, and nothing is saved without it. Where claude.ai can't save files, the button hides and \"Copy my data\" still works. The desktop app and the downloaded copy save the file as before.",
+  "A test with a stand-in for claude.ai checks all three cases (saved, declined, unavailable) and that the website never starts a plain download."
  ],
  "page": {
   "online": "https://munk11op.github.io/apologetics-handbook/",
@@ -24,13 +18,13 @@
    {
     "path": "Apologetics_Handbook.html",
     "src": "index.html",
-    "sha256": "4abc72efe207f09974adce8aa875bcd909d49893ecd4b288c514afdf50f1127b",
-    "size": 5384274
+    "sha256": "b32ec2842ce1dde499813b14da408d50f1d5e1a6342b11be996825c01f686a31",
+    "size": 5385167
    },
    {
     "path": "live_app.py",
     "src": "app/live_app.py",
-    "sha256": "475b1108d20a01e59f7983ea2fa7f78fbb21ec8ffc8723ad01dafce2b47eea36",
+    "sha256": "4e8b92837b2b64f1d42d0fe152df86aba2ecaf6dbd692fb8a12e70e5d32d8d1f",
     "size": 40789
    },
    {
