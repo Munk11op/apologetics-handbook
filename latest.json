@@ -2,14 +2,11 @@
  "version": "13.11.0",
  "date": "2026-12-25",
  "notes": [
-  "The right card comes up first for everyday wording. A new check set of 67 common claims as people actually say them (\"the bible has been changed so many times you cant trust it\", \"Peter was the first pope, read Matthew 16\", \"jesus didn't even know when the end would come\") plus 29 lines of small talk. The matcher now gets the right card first for 84% of them (was 64%) and in the top three for 93% (was 79%), and shows nothing for the small talk. How:",
-  "Nine new phrase rules for common wordings (the Bible being changed, \"three gods\" and \"one plus one plus one\", \"didn't know the hour\", \"science disproved God\", \"we are all God\", \"written by men\", eternal punishment, \"Jesus was just a prophet\", the Trinity \"invented later\") and ten older rules widened (Aisha, \"religion of peace\", \"made to look like\" at the cross, the first pope, Mormon \"become gods\", theosis \"by grace\", \"Paul made up Christianity\", \"God can't die\", \"faith vs works\", the Trinity \"not even in the Bible\").",
-  "Everyday phrases that also turn up in small talk (\"normal back then\", \"made to look like\", \"nine years old\") count only next to a word about the topic, so \"I was made to look like a fool at work\" or \"I've worked there nine years\" show nothing. Two older rules that fired on everyday chatter were tightened: \"works\" and \"dying\".",
-  "On the tuning set: right card first 68.0% (was 67.3%), top three unchanged at 81.1%, small talk shown 13.6% (was 14.4%); Live's false alarms while listening 11.8 per 100 lines (was 12.0). On the frozen test set, scored on the real page: right card first 58.9% (was 57.7%), top three 68.1% (was 67.5%), small talk shown unchanged at 30%, listening false alarms 15.0 per 100 (was 15.5). The scorer itself was repaired first (it had stopped working with the newer screens; eval/RUNS.md).",
-  "Ask, when it isn't sure, now shows the closest card as a link straight away (one tap) instead of only \"Show the closest cards anyway\".",
-  "Faster first load on phones. The app's code now comes before the Bible text and the video catalog (about 2 MB that loads in the background anyway), so on a slow phone the answer box works after about 4.0 seconds instead of 5.7.",
-  "Every screen, checked on a phone and a wide screen:",
-  "The answer view on a phone puts the claim on one full-width line under the buttons (two lines; tap for all of it), so \"Say this\" starts near the top, and Key Scripture now comes before \"Not it? Other matches\"."
+  "Type a claim the way people actually say it, and the right answer comes up first more often.",
+  "When the handbook isn't sure, it shows the closest answer straight away.",
+  "It opens faster on phones.",
+  "On phones, the reply and its Scripture are at the top of each answer, and topic pages start with the cards.",
+  "The Bible search understands references, such as \"John 3:16\"."
  ],
  "page": {
   "online": "https://munk11op.github.io/apologetics-handbook/",
