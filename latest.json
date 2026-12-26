@@ -1,12 +1,9 @@
 {
- "version": "13.11.0",
- "date": "2026-12-25",
+ "version": "13.11.1",
+ "date": "2026-12-26",
  "notes": [
-  "Type a claim the way people actually say it, and the right answer comes up first more often.",
-  "When the handbook isn't sure, it shows the closest answer straight away.",
-  "It opens faster on phones.",
-  "On phones, the reply and its Scripture are at the top of each answer, and topic pages start with the cards.",
-  "The Bible search understands references, such as \"John 3:16\"."
+  "The Guide now explains the Windows and Mac app and the video library more clearly, with a link to the download page.",
+  "The Mac download's read-me has the right steps for newer Macs."
  ],
  "page": {
   "online": "https://munk11op.github.io/apologetics-handbook/",
@@ -21,13 +18,13 @@
    {
     "path": "Apologetics_Handbook.html",
     "src": "index.html",
-    "sha256": "f973a3aac5130b0187ab4a3d8a905a2c4b69145a17b69a2996e85a3b5081076b",
-    "size": 5432661
+    "sha256": "99cc874e4f95753a11a1b0844be6747fe2680319aee518e6caff3e6d7c517c54",
+    "size": 5432205
    },
    {
     "path": "live_app.py",
     "src": "app/live_app.py",
-    "sha256": "e3891856e11989730a6bf09c4da63bcb94605e1ac69a2ff4173a818afee53305",
+    "sha256": "464f586f9bf1f56d5a3be2e3fb2eaf05576a1ffe76f31322dcc15c5532d97c05",
     "size": 40789
    },
    {
