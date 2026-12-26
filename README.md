@@ -29,4 +29,4 @@ The Windows and Mac app can also listen to a debate or video and show the matchi
 
 See [what's new](https://github.com/Munk11op/apologetics-handbook/releases/latest).
 
-The app and the offline copy look here once a day for a new version. Nothing about you is sent. Credits for the Bible texts and word data: [THIRD-PARTY.md](bible/THIRD-PARTY.md).
+The app and the offline copy look here once a day for a new version. Nothing about you is sent. [Credits and licenses](CREDITS.md).
